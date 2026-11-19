@@ -1,0 +1,34 @@
+body {
+  margin: 0;
+}
+
+h1 {
+  background-color: rgb(163, 163, 163);
+  margin: 0;
+  display: flex;
+  justify-content: flex-end;
+  padding-right: 20%;
+}
+
+.amount {
+  display: flex;
+  justify-content: space-between;
+  padding-left: 5%;
+  padding-right: 5%;
+}
+
+.amount-requested {
+  display: flex;
+  flex-direction: column;
+}
+
+.period {
+  display: flex;
+  flex-direction: column;
+  padding-left: 5%;
+  width: 15%;
+}
+
+.paragraph {
+  padding-left: 5%;
+}
