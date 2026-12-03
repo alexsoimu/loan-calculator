@@ -3,43 +3,79 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Document</title>
+    <title>Loan Offer Calculator</title>
     <link rel="stylesheet" href="/style.css" />
   </head>
   <body>
     <h1>Our offer</h1>
 
-    <div class="amount">
-      <div class="amount-requested">
-        <label for="points">Amount requested</label>
-        <input type="range" id="points" name="points" min="0" max="5000" />
+    <main class="offer-container">
+      <div class="controls-and-summary">
+        <div class="sliders">
+          <div class="control-group">
+            <label for="amount-range">Amount requested</label>
+            <div class="range-row">
+              <input
+                type="range"
+                id="amount-range"
+                name="amount-range"
+                min="100"
+                max="5000"
+                value="100"
+                step="100"
+              />
+              <span id="amount-value" class="range-value">100 $</span>
+            </div>
+          </div>
+
+          <div class="control-group">
+            <label for="period-range">Choose period</label>
+            <div class="range-row">
+              <input
+                type="range"
+                id="period-range"
+                name="period-range"
+                min="1"
+                max="24"
+                value="1"
+              />
+              <span id="period-value" class="range-value">1 months</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="summary">
+          <div class="whole-amount">
+            <span class="summary-label">the whole amount</span>
+            <strong id="whole-amount-value" class="summary-value"
+              >110.00 $</strong
+            >
+          </div>
+
+          <div class="percent">
+            <span class="summary-label">percent</span>
+            <strong id="percent-value" class="summary-value">10 %</strong>
+          </div>
+        </div>
       </div>
 
-      <div class="whole-amount">the whole amount</div>
-
-      <div class="percent">percent</div>
-    </div>
-
-    <div class="period">
-      <label for="points">Choose period</label>
-      <input type="range" id="points" name="points" min="1" max="12" />
-    </div>
-
-    <div class="paragraph">
-      <p>minimum loan amount 100 $</p>
-      <p>maximum loan amount 5000 $</p>
-      <p>
-        if you take out a loan for a period of more than six months, the
-        interest rate drops by 0.5 percent
-      </p>
-      <p>
-        if you take out a loan for a period of more than twelve months, the
-        interest rate drops by 1 percent
-      </p>
-      <p>
-        if you take a loan for two years, the interest rate drops by 1.5 percent
-      </p>
-    </div>
+      <div class="paragraph">
+        <p>minimum loan amount 100 $</p>
+        <p>maximum loan amount 5000 $</p>
+        <p>
+          if you take out a loan for a period of more than six months, the
+          interest rate drops by 0.5 percent
+        </p>
+        <p>
+          if you take out a loan for a period of more than twelve months, the
+          interest rate drops by 1 percent
+        </p>
+        <p>
+          if you take a loan for two years, the interest rate drops by 1.5
+          percent
+        </p>
+      </div>
+    </main>
 
     <script src="/script.js"></script>
   </body>

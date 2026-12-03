@@ -1,34 +1,123 @@
+* {
+  box-sizing: border-box;
+}
+
 body {
   margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #f3f4f6;
+  color: #111111;
 }
 
 h1 {
-  background-color: rgb(163, 163, 163);
+  background-color: #c4c7cc;
   margin: 0;
+  padding: 14px 18% 14px 0;
   display: flex;
   justify-content: flex-end;
-  padding-right: 20%;
+  font-size: 28px;
 }
 
-.amount {
+.offer-container {
+  padding: 35px 5%;
+}
+
+.controls-and-summary {
   display: flex;
   justify-content: space-between;
-  padding-left: 5%;
-  padding-right: 5%;
+  align-items: flex-start;
+  gap: 40px;
 }
 
-.amount-requested {
+/* Zona din stânga: sliderele */
+.sliders {
   display: flex;
   flex-direction: column;
+  gap: 14px;
 }
 
-.period {
+.control-group {
   display: flex;
   flex-direction: column;
-  padding-left: 5%;
-  width: 15%;
+  gap: 6px;
 }
 
+.control-group label {
+  font-size: 15px;
+}
+
+.range-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+input[type="range"] {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 380px;
+  height: 8px;
+  background: #7f858d;
+  border-radius: 5px;
+  outline: none;
+  cursor: pointer;
+}
+
+/* Bulina slider-ului pentru Chrome / Edge / Safari */
+input[type="range"]::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background: #3ab6a8;
+  cursor: pointer;
+}
+
+/* Bulina slider-ului pentru Firefox */
+input[type="range"]::-moz-range-thumb {
+  width: 18px;
+  height: 18px;
+  border: none;
+  border-radius: 50%;
+  background: #3ab6a8;
+  cursor: pointer;
+}
+
+.range-value {
+  font-size: 16px;
+}
+
+/* Zona din dreapta: rezultatele */
+.summary {
+  display: flex;
+  gap: 65px;
+  padding-right: 6%;
+}
+
+.whole-amount,
+.percent {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.summary-label {
+  font-size: 15px;
+}
+
+.summary-value {
+  font-size: 22px;
+  font-weight: 700;
+}
+
+/* Paragrafele explicative de jos */
 .paragraph {
-  padding-left: 5%;
+  margin-top: 40px;
+}
+
+.paragraph p {
+  margin: 4px 0;
+  font-size: 15px;
+  line-height: 1.4;
 }
